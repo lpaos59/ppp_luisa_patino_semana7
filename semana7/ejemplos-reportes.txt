@@ -1,0 +1,12 @@
+Ejemplo 1:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Vertimento de aguas residuales de hogares a río Piedras"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Salud pública",
+  "descripcion": "Identificación de focos de casos de chikunguña en la zona rural de La Almería"
+}
+

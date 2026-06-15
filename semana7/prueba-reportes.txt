@@ -1,0 +1,8 @@
+cuando se consultan ambos reportes y funciones GET y POST, sólo hay un cambio leve en lo que se recibe:
+
+al utilizar GET, como sólo se estan consultando datos existentes del JSON, esto me activará lo que hay en, 
+app.get ("reportes"), y me está dando los datos que ya tenemos guardados en el server.js, y nada más. 
+
+por lo contrario al utilizar el POST, estoy agregando información nueva, en este caso que hay información 
+de un reporte registrado y se puede entender que se guardó la nueva información. 
+
